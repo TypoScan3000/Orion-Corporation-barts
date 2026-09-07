@@ -56,7 +56,7 @@ plot.barts_phase_result <- function(x, ...) {
       matlines(n, replace(mu, I, NA), col = "grey", lwd = 2, lty = 1)
     }
 
-    # Posterior probability of being being best
+    # Posterior probability of being best
     par(mar = c(5, 5, 0, 1))
     matplot(
       n, p,

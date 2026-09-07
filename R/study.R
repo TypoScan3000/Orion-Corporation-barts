@@ -109,7 +109,7 @@ plot.barts_study_result <- function(x, ...) {
   for (result in x) {
     n <- result$n_start + seq_len(nrow(result$mu)) - 1L
 
-    # Posterior probability of being being best
+    # Posterior probability of being best
     matlines(n, result$p, lty = 1)
 
     # Add annotations from rule
